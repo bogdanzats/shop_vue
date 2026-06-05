@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Domů",
+    "catalog": "Katalog",
+    "cart": "Košík",
+    "checkout": "Pokladna"
+  },
+  "home": {
+    "hero": {
+      "title": "Vše, co potřebujete, na jednom místě",
+      "subtitle": "Kvalitní produkty doručené až ke dveřím",
+      "cta": "Procházet katalog"
+    },
+    "featured": "Doporučené produkty"
+  },
+  "catalog": {
+    "title": "Katalog produktů",
+    "filters": "Filtry",
+    "sort": {
+      "label": "Seřadit podle",
+      "priceAsc": "Cena: od nejnižší",
+      "priceDesc": "Cena: od nejvyšší",
+      "nameAz": "Název: A–Z"
+    },
+    "category": "Kategorie",
+    "priceRange": "Cenové rozpětí",
+    "inStockOnly": "Pouze skladem",
+    "noResults": "Žádné produkty nenalezeny",
+    "products": "produktů",
+    "resetFilters": "Resetovat filtry"
+  },
+  "product": {
+    "addToCart": "Přidat do košíku",
+    "quantity": "Množství",
+    "inStock": "Skladem",
+    "outOfStock": "Vyprodáno",
+    "breadcrumb": {
+      "home": "Domů",
+      "catalog": "Katalog"
+    }
+  },
+  "cart": {
+    "title": "Nákupní košík",
+    "empty": "Váš košík je prázdný",
+    "subtotal": "Mezisoučet",
+    "shipping": "Odhadované poštovné",
+    "total": "Celkem",
+    "checkout": "Pokračovat k pokladně",
+    "remove": "Odebrat"
+  },
+  "checkout": {
+    "title": "Pokladna",
+    "firstName": "Jméno",
+    "lastName": "Příjmení",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "address": "Adresa",
+    "city": "Město",
+    "postalCode": "PSČ",
+    "submit": "Objednat",
+    "success": "Objednávka úspěšně odeslána! Děkujeme za nákup.",
+    "validation": {
+      "required": "Toto pole je povinné",
+      "email": "Zadejte platnou e-mailovou adresu",
+      "postalCode": "Zadejte platné PSČ"
+    }
+  },
+  "notFound": {
+    "title": "Stránka nenalezena",
+    "message": "Stránka, kterou hledáte, neexistuje.",
+    "back": "Zpět do katalogu"
+  }
+}

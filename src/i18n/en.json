@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "checkout": "Checkout"
+  },
+  "home": {
+    "hero": {
+      "title": "Everything you need, all in one place",
+      "subtitle": "Quality products delivered to your door",
+      "cta": "Browse Catalog"
+    },
+    "featured": "Featured Products"
+  },
+  "catalog": {
+    "title": "Product Catalog",
+    "filters": "Filters",
+    "sort": {
+      "label": "Sort by",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "nameAz": "Name: A–Z"
+    },
+    "category": "Category",
+    "priceRange": "Price Range",
+    "inStockOnly": "In stock only",
+    "noResults": "No products found",
+    "products": "products",
+    "resetFilters": "Reset filters"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "quantity": "Quantity",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "breadcrumb": {
+      "home": "Home",
+      "catalog": "Catalog"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "shipping": "Estimated Shipping",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal Code",
+    "submit": "Place Order",
+    "success": "Order placed successfully! Thank you for your purchase.",
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "postalCode": "Please enter a valid postal code"
+    }
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "The page you are looking for does not exist.",
+    "back": "Back to Catalog"
+  }
+}
