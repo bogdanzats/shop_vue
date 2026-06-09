@@ -1,4 +1,4 @@
-# SportShop — E-commerce Catalog
+# Shop — E-commerce Catalog
 
 A portfolio project: a fully functional sports equipment store built with Vue 3 and TypeScript. Covers the full frontend stack — state management, routing, API integration, i18n, E2E tests, CI/CD, and error monitoring.
 
